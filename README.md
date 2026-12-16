@@ -21,12 +21,12 @@ Version 1.62.1
 Дахин ажиллуулах:
 
 ```bash
-python -m venv venv && source venv/Scripts/activate      # Linux: venv/bin/activate
+python -m venv venv && source venv/Scripts/activate     
 pip install pytest
 npm ci && npx playwright install chromium
-export PYTHONUTF8=1                                      # Windows-д кирилл гаралтад
-pytest -v                                                # tests_ai/ + test_check_staff.py → 86 passed
-npx playwright test                                      # 3 passed (v1 id, self-healing v2, семантик v1)
+export PYTHONUTF8=1                                      
+pytest -v                                                
+npx playwright test                                      
 python check_staff.py staff.csv units.csv
 ```
 
