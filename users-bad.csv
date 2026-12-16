@@ -1,0 +1,19 @@
+name,email,age,country,role
+Lena Hartmann,lena.hartmann@example.com,34,Germany,Engineer
+Marco Bellini,marco.bellini@example.com,200,Italy,Designer
+Aiko Tanabe,aiko.tanabe@example.com,41,,Manager
+Samuel Okoro,samuel.okoro.example.com,25,Nigeria,Analyst
+Clara Dubois,clara.dubois@example.com,37,France,Developer
+Tomas Novak,tomas.novak@example.com,0,Czech Republic,Manager
+Priya Raman,LENA.HARTMANN@example.com,30,India,Developer
+Erik Lindqvist,erik@lindqvist@example.com,45,Sweden,Architect
+   ,sofia.alvarez@example.com,23,Spain,Intern
+Daniel Park,daniel.park@example,33,South Korea,Engineer
+Amara Nwosu,amara.nwosu@example.com,twenty,Ghana,Designer
+Lukas Meier,lukas.meier@example.com,-5,Switzerland,Analyst
+Hanna Kowalska,hanna.kowalska@example.com,31,Poland
+Oliver Brown,oliver.brown@example.com; ob@example.com,48,Canada,Manager
+Mei Lin,mei.lin@example.com,26,Singapore,Designer
+Juan Torres,,36,Mexico,Engineer
+Fatima Alsayed,fatima.alsayed@example.com,120,Egypt,Analyst
+Ethan Walsh,ethan.walsh@example.com,22,Ireland,Intern
