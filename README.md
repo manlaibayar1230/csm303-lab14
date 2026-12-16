@@ -38,7 +38,7 @@ python check_staff.py staff.csv units.csv
 | **Claude Haiku 5.5** (`claude-haiku-5-5`) | Ажил 4-ийн synthetic өгөгдөл (v1, v2). |
 | **ChatGPT** (chatgpt.com, нэвтрээгүй үнэгүй горим) | Ажил 5б-ийн дүрмийн жагсаалтыг Claude-тай ижил prompt-оор давтаж, хоёр AI-г харьцуулсан. |
 | **Claude Code (Claude Opus 5.5)**, туслах | AI-ийн гаралтыг шүүх, `validators.py`-ийн засвар, `check_data.py`, `users-bad.csv`, `check_staff.py`-ийн дүрмүүд, `test_check_staff.py`-ийн тестүүд, тайлангийн ноорог. |
-| **Би** | Даалгавар өгөх, AI-ийн санал бүрийг хянах, шийдвэрийн хүснэгт ба тодруулах асуултыг батлах, бүх командыг өөрийн машин дээр ажиллуулж `results/`-ыг шалгах. |
+| **Би** | AI-ийн санал бүрийг хянах, шийдвэрийн хүснэгт ба тодруулах асуултыг батлах, бүх командыг өөрийн машин дээр ажиллуулж `results/`-ыг шалгах. |
 
 Prompt-ууд (AI-ийн нэр, загвар, огноотой) болон AI-ийн хариултын гол хэсгүүд `prompts/ajil1.md` … `prompts/ajil5.md`-д байна. AI-ийн гаралтыг засваргүй хадгалсан файлууд: `prompts/ajil1.md` (түүхий кейсүүд), `tests_ai/test_validators.py`, `tests_ai_code_only/test_validators_code_only.py`, `users-v1.csv`, `users.csv`. Бодит хүний өгөгдлийг AI-д өгөөгүй: `staff.csv` нь зохиомол, prompt-д зөвхөн эхний 10 мөрийг өгсөн.
 
