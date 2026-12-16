@@ -1,0 +1,112 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Project\lab14-ai-qa\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Project\lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 32 items
+
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_valid[user@example.com] PASSED [  3%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_valid[john.doe@mail.org] PASSED [  6%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_valid[a@b] FAILED [  9%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_valid[name+tag@domain.mn] PASSED [ 12%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_missing_at[userexample.com] PASSED [ 15%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_missing_at[plainstring] PASSED [ 18%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_missing_at[] PASSED [ 21%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_test_com_domain_rejected PASSED [ 25%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_only_at_sign FAILED [ 28%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_empty_local_part_with_test_com PASSED [ 31%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_test_com_as_subdomain_is_allowed PASSED [ 34%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_test_com_prefix_not_rejected PASSED [ 37%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_test_com_case_sensitive FAILED [ 40%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_multiple_at_signs FAILED [ 43%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_weak_short PASSED [ 46%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_strong_alpha_and_digit PASSED [ 50%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_medium_only_letters PASSED [ 53%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_medium_only_digits PASSED [ 56%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_length_7_is_weak PASSED [ 59%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_length_8_is_not_weak PASSED [ 62%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_empty_is_weak PASSED [ 65%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_short_but_mixed_is_weak PASSED [ 68%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_only_symbols_is_medium[!!!!!!!!] PASSED [ 71%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_only_symbols_is_medium[........] PASSED [ 75%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_only_symbols_is_medium[        ] PASSED [ 78%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_symbols_with_digit_only_is_medium PASSED [ 81%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_symbols_with_letter_only_is_medium PASSED [ 84%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_unicode_letters_and_digit PASSED [ 87%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_long_strong PASSED [ 90%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_non_string_raises[None] PASSED [ 93%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_non_string_raises[12345678] PASSED [ 96%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_none_raises FAILED [100%]
+
+================================== FAILURES ===================================
+_______________________ test_is_valid_email_valid[a@b] ________________________
+
+email = 'a@b'
+
+    @pytest.mark.parametrize("email", [
+        "user@example.com",
+        "john.doe@mail.org",
+        "a@b",
+        "name+tag@domain.mn",
+    ])
+    def test_is_valid_email_valid(email):
+>       assert validators.is_valid_email(email) is True
+E       AssertionError: assert False is True
+E        +  where False = <function is_valid_email at 0x0000022BBBE27880>('a@b')
+E        +    where <function is_valid_email at 0x0000022BBBE27880> = validators.is_valid_email
+
+tests_ai_code_only\test_validators_code_only.py:16: AssertionError
+______________________ test_is_valid_email_only_at_sign _______________________
+
+    def test_is_valid_email_only_at_sign():
+        # Одоогийн код "@" агуулсан л бол хүчинтэйд тооцно
+>       assert validators.is_valid_email("@") is True
+E       AssertionError: assert False is True
+E        +  where False = <function is_valid_email at 0x0000022BBBE27880>('@')
+E        +    where <function is_valid_email at 0x0000022BBBE27880> = validators.is_valid_email
+
+tests_ai_code_only\test_validators_code_only.py:38: AssertionError
+_________________ test_is_valid_email_test_com_case_sensitive _________________
+
+    def test_is_valid_email_test_com_case_sensitive():
+        # Том жижиг үсгийг ялгадаг тул TEST.COM хоригдохгүй
+>       assert validators.is_valid_email("user@TEST.COM") is True
+E       AssertionError: assert False is True
+E        +  where False = <function is_valid_email at 0x0000022BBBE27880>('user@TEST.COM')
+E        +    where <function is_valid_email at 0x0000022BBBE27880> = validators.is_valid_email
+
+tests_ai_code_only\test_validators_code_only.py:56: AssertionError
+____________________ test_is_valid_email_multiple_at_signs ____________________
+
+    def test_is_valid_email_multiple_at_signs():
+>       assert validators.is_valid_email("a@b@c.com") is True
+E       AssertionError: assert False is True
+E        +  where False = <function is_valid_email at 0x0000022BBBE27880>('a@b@c.com')
+E        +    where <function is_valid_email at 0x0000022BBBE27880> = validators.is_valid_email
+
+tests_ai_code_only\test_validators_code_only.py:60: AssertionError
+_______________________ test_is_valid_email_none_raises _______________________
+
+    def test_is_valid_email_none_raises():
+        with pytest.raises(TypeError):
+>           validators.is_valid_email(None)
+
+tests_ai_code_only\test_validators_code_only.py:133: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+email = None
+
+    def is_valid_email(email):
+        # Заалт 1: '@' яг НЭГ
+>       if email.count("@") != 1:
+           ^^^^^^^^^^^
+E       AttributeError: 'NoneType' object has no attribute 'count'
+
+validators.py:24: AttributeError
+=========================== short test summary info ===========================
+FAILED tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_valid[a@b]
+FAILED tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_only_at_sign
+FAILED tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_test_com_case_sensitive
+FAILED tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_multiple_at_signs
+FAILED tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_none_raises
+======================== 5 failed, 27 passed in 0.16s =========================
