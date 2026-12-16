@@ -1,0 +1,41 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Project\lab14-ai-qa\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Project\lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 32 items
+
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_valid[user@example.com] PASSED [  3%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_valid[john.doe@mail.org] PASSED [  6%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_valid[a@b] PASSED [  9%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_valid[name+tag@domain.mn] PASSED [ 12%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_missing_at[userexample.com] PASSED [ 15%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_missing_at[plainstring] PASSED [ 18%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_missing_at[] PASSED [ 21%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_test_com_domain_rejected PASSED [ 25%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_only_at_sign PASSED [ 28%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_empty_local_part_with_test_com PASSED [ 31%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_test_com_as_subdomain_is_allowed PASSED [ 34%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_test_com_prefix_not_rejected PASSED [ 37%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_test_com_case_sensitive PASSED [ 40%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_multiple_at_signs PASSED [ 43%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_weak_short PASSED [ 46%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_strong_alpha_and_digit PASSED [ 50%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_medium_only_letters PASSED [ 53%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_medium_only_digits PASSED [ 56%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_length_7_is_weak PASSED [ 59%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_length_8_is_not_weak PASSED [ 62%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_empty_is_weak PASSED [ 65%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_short_but_mixed_is_weak PASSED [ 68%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_only_symbols_is_medium[!!!!!!!!] PASSED [ 71%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_only_symbols_is_medium[........] PASSED [ 75%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_only_symbols_is_medium[        ] PASSED [ 78%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_symbols_with_digit_only_is_medium PASSED [ 81%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_symbols_with_letter_only_is_medium PASSED [ 84%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_unicode_letters_and_digit PASSED [ 87%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_long_strong PASSED [ 90%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_non_string_raises[None] PASSED [ 93%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength_non_string_raises[12345678] PASSED [ 96%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email_none_raises PASSED [100%]
+
+============================= 32 passed in 0.06s ==============================
