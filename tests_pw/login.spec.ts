@@ -14,5 +14,20 @@ test(`id локатор — ${DEMO}`, async ({ page }) => {
   await page.locator('#loginBtn').click();
 });
 
-// TODO Ажил 3: AI-ийн санал болгосон (self-healing) локатортой тест
-// TODO Ажил 3: getByRole('button', { name: 'Нэвтрэх' }) семантик локатортой тест
+// Ажил 3: self-healing — эвдэрсэн #loginBtn-ийн оронд AI (Claude Sonnet 5.5)-ийн
+// demo-v2.html-ийн DOM-оос санал болгосон локатор (prompts/ajil3.md, хувилбар №1, ~90%).
+// Үргэлж v2 дээр ажиллана: «эдгэрсэн» тест нь эвдэрсэн хуудсанд зориулагдсан.
+test('self-healing (AI санал) — demo-v2.html', async ({ page }) => {
+  await page.goto(pageUrl('demo-v2.html'));
+  const btn = page.getByRole('button', { name: 'Нэвтрэх' });
+  await expect(btn).toHaveCount(1);          // AI-ийн «давхцахгүй» гэсэн таамгийг шалгана
+  await btn.click();
+});
+
+// Ажил 3: семантик локатор — DEMO-оор v1, v2 хоёуланд ажиллана
+test(`семантик локатор — ${DEMO}`, async ({ page }) => {
+  await page.goto(pageUrl(DEMO));
+  const btn = page.getByRole('button', { name: 'Нэвтрэх' });
+  await expect(btn).toBeVisible();
+  await btn.click();
+});
