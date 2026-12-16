@@ -12,7 +12,20 @@ Playwright тест маань `page.locator('#loginBtn').click()` дээр Time
 
 Шинэ DOM (v2):
 ```html
-<demo-v2.html-ийн агуулга БҮТНЭЭР>
+<!DOCTYPE html>
+<html lang="mn">
+<head><meta charset="utf-8"><title>Нэвтрэх — v2 (шинэчилсэн дизайн)</title></head>
+<body>
+  <header><h1>Тавтай морил</h1></header>
+  <main>
+    <form class="auth-form">
+      <div class="field"><input name="user_email" type="email" placeholder="И-мэйл хаяг"></div>
+      <div class="field"><input name="user_password" type="password" placeholder="Нууц үг"></div>
+      <button class="btn btn-primary" type="submit">Нэвтрэх</button>
+    </form>
+  </main>
+</body>
+</html>
 ```
 ````
 
